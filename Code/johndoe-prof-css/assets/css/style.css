@@ -1,0 +1,492 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  background-color: #2b2c2c;
+  font-family: Poppins, sans-serif;
+  color: #fff;
+}
+
+a {
+  color: #fff;
+  text-decoration: inherit;
+  color: inherit;
+}
+
+.background_color {
+  background-color: #303131;
+}
+
+.container_extra {
+  padding-top: 80px;
+  padding-bottom: 1px;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.container {
+  padding-left: 135px;
+  padding-right: 135px;
+}
+
+.maxw {
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Header */
+header {
+  margin-top: 20px;
+  height: 92px;
+  align-items: center;
+}
+
+.logo {
+  width: auto;
+  height: 35px;
+}
+
+nav {
+  display: inherit;
+  column-gap: 42px;
+}
+
+h1 {
+  font-size: 60px;
+  font-style: normal;
+  font-family: Poppins;
+  font-weight: 600;
+  line-height: 90px;
+  letter-spacing: 0.72px;
+}
+
+h2 {
+  font-size: 45px;
+  font-style: normal;
+  font-family: Poppins;
+  font-weight: 700;
+  line-height: 54px;
+}
+
+h3 {
+  font-size: 36px;
+  font-style: normal;
+  font-family: Poppins;
+  font-weight: 600;
+  line-height: 38px;
+  box-shadow: none;
+}
+
+h5 {
+  font-size: 16px;
+  font-style: normal;
+  font-family: Poppins;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+h6 {
+  font-size: 14px;
+  font-style: normal;
+  font-family: Poppins;
+  font-weight: 500;
+  line-height: 30px;
+}
+
+button {
+  white-space: nowrap;
+}
+
+.buttonfirst {
+  background-color: transparent;
+  border-radius: 4px;
+  border: 2px solid #feb633;
+  color: #feb633;
+  font-family: Poppins;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 35px;
+  padding: 14px 70px 15px 70px;
+  margin-top: 45px;
+}
+
+.buttonfirst:hover {
+  transition: all 0.3s ease;
+  background-color: #feb633;
+  color: #fff;
+}
+
+.buttonvw {
+  background-color: #feb633;
+  border-radius: 4px;
+  border: 2px solid #feb633;
+  color: #fff;
+  font-family: Poppins;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 35px;
+  padding: 15px 40px 15px 40px;
+  margin-top: 45px;
+}
+
+.buttonvw:hover {
+  transition: all 0.3s ease;
+  background-color: transparent;
+  color: #feb633;
+}
+
+.buttoncmdc {
+  background-color: transparent;
+  border-radius: 4px;
+  border: 2px solid #feb633;
+  color: #feb633;
+  font-size: 20px;
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 35px;
+  padding: 15px 40px 15px 40px;
+  margin-top: 45px;
+}
+
+.buttoncmdc:hover {
+  transition: all 0.3s ease;
+  background-color: #feb633;
+  color: #fff;
+}
+
+span {
+  color: #feb633;
+}
+
+p {
+  color: #9f9f9f;
+  font-family: Poppins;
+  font-size: 23px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 35px;
+}
+
+.under_ab_me {
+  width: 100px;
+  height: 4px;
+  background: #feb633;
+  border: none;
+}
+
+/*  STR1 - Johne Doe */
+
+.JD-Vance {
+  color: #ccc;
+  font-family: Poppins;
+  font-size: 23px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 35px;
+}
+
+.str-1 {
+  margin-top: 100px;
+}
+
+.str-1-left {
+  margin-top: 155px;
+  max-width: 405px;
+}
+
+.str-1-right {
+  max-width: 670px;
+  margin-left: 95px;
+}
+
+/* STR 2 - About me  */
+.str-2 {
+  padding-top: 120px;
+  padding-bottom: 240px;
+  align-content: center !important;
+  justify-content: center !important;
+  gap: 60px;
+}
+
+.str-2-left {
+  width: 427px;
+  height: 265px;
+  background-image: url("../img/about_shap.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: contain;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.str-2-left>h2 {
+  top: 135px;
+  left: 130px;
+}
+
+.str-2-left>hr {
+  left: 130px;
+  top: 150px
+}
+
+.str-2-right {
+  max-width: 600px;
+}
+
+.space-buttons {
+  display: flex;
+  gap: 30px;
+}
+
+/* STR 3 - Services  */
+.str-3 {
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-top: 110px;
+  margin-bottom: 140px;
+}
+
+.str-3-text {
+  text-align: center;
+}
+
+.str-3-divs {
+  margin-top: 105px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.h3-boxdiv {
+  width: 570px;
+  height: 315px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+.h3-boxdiv>p {
+  color: #fff;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.h3-boxdiv>h3 {
+  padding-top: 20px;
+}
+
+.h3-boxdiv>img {
+  height: 60px;
+  padding-top: 60px;
+}
+
+#h3-box1 {
+  border-radius: 10px;
+  background: rgba(36, 176, 254, 0.5)
+}
+
+#h3-box2 {
+  border-radius: 10px;
+  background: rgba(254, 187, 36, 0.5);
+}
+
+#h3-box3 {
+  border-radius: 10px;
+  background: rgba(214, 54, 208, 0.5);
+}
+
+#h3-box4 {
+  border-radius: 10px;
+  background: rgba(2, 204, 71, 0.5);
+}
+
+/* STR 4 - Contact me */
+.str-4-top {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.str-4-left>a {
+  color: #727B86;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+label {
+  color: #777;
+  font-family: Poppins;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+input {
+  height: 60px;
+  font-family: Poppins;
+  background-color: #363737;
+  border: none;
+  box-sizing: border-box;
+  margin-top: 15px;
+}
+
+#name {
+  width: 770px;
+  padding-left: 25px;
+}
+
+.komplikacija {
+  display: flex;
+  gap: 30px;
+}
+
+.komplikacija>input {
+  width: 370px;
+  padding-left: 25px;
+}
+
+.komplikacija_label {
+  display: flex;
+  gap: 285px;
+}
+
+a.p4-1 {
+  color: #727B86;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+a.p4-2 {
+  color: #CCC;
+  font-family: Poppins;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+input[type=submit] {
+  width: 192px;
+  height: 60px;
+  padding: 0;
+  border-radius: 4px;
+  border: 2px solid #FEB633;
+  background: #FEB633;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 15px;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+input::placeholder {
+  color: #777;
+  font-family: Poppins;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+textarea::placeholder {
+  color: #777;
+  font-family: Poppins;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
+
+textarea {
+  width: 770px;
+  height: 235px;
+  font-family: Poppins;
+  background: #363737;
+  border: none;
+  box-sizing: border-box;
+  padding-left: 25px;
+  padding-top: 20px;
+  resize: none;
+  margin-top: 15px;
+}
+
+/* STR 5 - J */
+.str-5 {
+  height: 660px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 350px;
+  margin-bottom: 395;
+}
